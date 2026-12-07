@@ -23,7 +23,7 @@ parametros = {"key": api_key, "steamid": steam_id, "format": "json", "include_ap
 response = requests.get(url, params=parametros)
 
 data = response.json()
-games = data["response"]["games"]
+games = sorted(data["response"]["games"], key=lambda game: game["name"].lower())
 
 # Limpiar datos con indice
 my_games = []

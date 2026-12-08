@@ -1,5 +1,5 @@
-from steam_api import get_games
-from ui import show_library, choose_game
+from vapor.steam_api import get_games
+from vapor.ui import show_library, choose_game
 import webbrowser
 
 def main():

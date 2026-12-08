@@ -1,0 +1,2 @@
+[console_scripts]
+vapor = vapor.main:main
